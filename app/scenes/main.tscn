@@ -56,34 +56,35 @@ layout_mode = 2
 [node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/Panel"]
 layout_mode = 2
 mouse_filter = 1
-text = "t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-tt
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t
-t"
+text = "6767
+67
+67
+67
+v
+v
+67
+67
+6767
+
+6767
+67
+67
+
+v
+67
+67
+67
+67
+67
+67
+67
+67
+67
+
+67
+67
+67
+6767
+6767
+67
+6767"
