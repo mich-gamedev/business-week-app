@@ -1,0 +1,56 @@
+[gd_resource type="Theme" load_steps=8 format=3 uid="uid://c3p3vttb1aau0"]
+
+[ext_resource type="FontFile" uid="uid://c7de2nche85if" path="res://TenorSans-Regular.ttf" id="1_24q3n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_24q3n"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vmmo2"]
+content_margin_bottom = 4.0
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ru1r"]
+draw_center = false
+border_width_bottom = 4
+border_color = Color(0.4745098, 0.84705883, 0.6627451, 1)
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_24q3n"]
+draw_center = false
+border_width_bottom = 4
+border_color = Color(0.34117648, 0.6901961, 0.4117647, 1)
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_vmmo2"]
+color = Color(0.27450982, 0.28235295, 0.2784314, 1)
+grow_begin = 4.0
+grow_end = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ci82a"]
+bg_color = Color(0.17254902, 0.18039216, 0.1764706, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_color = Color(0.27450982, 0.28235295, 0.2784314, 1)
+border_blend = true
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+anti_aliasing = false
+
+[resource]
+default_font = ExtResource("1_24q3n")
+FlatButton/colors/icon_hover_color = Color(0.9137255, 0.9647059, 0.88235295, 1)
+FlatButton/colors/icon_hover_pressed_color = Color(0.4745098, 0.84705883, 0.6627451, 1)
+FlatButton/colors/icon_normal_color = Color(0.8156863, 0.7764706, 0.6901961, 1)
+FlatButton/colors/icon_pressed_color = Color(0.34117648, 0.6901961, 0.4117647, 1)
+FlatButton/styles/focus = SubResource("StyleBoxEmpty_24q3n")
+FlatButton/styles/hover = SubResource("StyleBoxFlat_vmmo2")
+FlatButton/styles/hover_pressed = SubResource("StyleBoxFlat_0ru1r")
+FlatButton/styles/normal = SubResource("StyleBoxFlat_vmmo2")
+FlatButton/styles/pressed = SubResource("StyleBoxFlat_24q3n")
+HSeparator/styles/separator = SubResource("StyleBoxLine_vmmo2")
+Label/colors/font_color = Color(0.8156863, 0.7764706, 0.6901961, 1)
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_ci82a")
