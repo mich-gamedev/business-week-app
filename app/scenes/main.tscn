@@ -1,4 +1,13 @@
-[gd_scene format=3 uid="uid://ckdprvw8syii3"]
+[gd_scene load_steps=5 format=3 uid="uid://ckdprvw8syii3"]
+
+[ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="2_sugp2"]
+
+[sub_resource type="Resource" id="Resource_jyhfs"]
+script = ExtResource("2_sugp2")
+
+[sub_resource type="Resource" id="Resource_tbgi4"]
+script = ExtResource("2_sugp2")
 
 [node name="Control" type="Control"]
 layout_mode = 3
@@ -36,12 +45,17 @@ text = "Unbound!!!!!!!"
 [node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
+script = ExtResource("1_0wfyh")
+wheel_scroll_damper = SubResource("Resource_jyhfs")
+dragging_scroll_damper = SubResource("Resource_tbgi4")
+metadata/_custom_type_script = "uid://bgqglerkcylxx"
 
 [node name="Panel" type="VBoxContainer" parent="VBoxContainer/ScrollContainer"]
 layout_mode = 2
 
 [node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/Panel"]
 layout_mode = 2
+mouse_filter = 1
 text = "t
 t
 t
