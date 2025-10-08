@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://c7de2nche85if"
-path="res://.godot/imported/TenorSans-Regular.ttf-6f582a8461e0be900322004f6b458210.fontdata"
+uid="uid://cgk7w8oy3ph42"
+path="res://.godot/imported/OpenSans_SemiCondensed-SemiBoldItalic.ttf-951115e99b6c01897d58ae924dfccde2.fontdata"
 
 [deps]
 
-source_file="res://TenorSans-Regular.ttf"
-dest_files=["res://.godot/imported/TenorSans-Regular.ttf-6f582a8461e0be900322004f6b458210.fontdata"]
+source_file="res://fonts/OpenSans_SemiCondensed-SemiBoldItalic.ttf"
+dest_files=["res://.godot/imported/OpenSans_SemiCondensed-SemiBoldItalic.ttf-951115e99b6c01897d58ae924dfccde2.fontdata"]
 
 [params]
 
@@ -30,12 +30,7 @@ Fallbacks=null
 fallbacks=[]
 Compress=null
 compress=true
-preload=[{
-"chars": [],
-"glyphs": [],
-"name": "New Configuration",
-"size": Vector2i(16, 0)
-}]
+preload=[]
 language_support={}
 script_support={}
 opentype_features={}

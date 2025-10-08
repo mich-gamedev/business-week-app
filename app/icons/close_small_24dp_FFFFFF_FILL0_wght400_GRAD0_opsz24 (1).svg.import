@@ -1,0 +1,18 @@
+[remap]
+
+importer="svg"
+type="DPITexture"
+uid="uid://tdloclu2or8o"
+path="res://.godot/imported/close_small_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24 (1).svg-a12d6c35c2cb25578cf64cfcb01e51f3.dpitex"
+
+[deps]
+
+source_file="res://icons/close_small_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24 (1).svg"
+dest_files=["res://.godot/imported/close_small_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24 (1).svg-a12d6c35c2cb25578cf64cfcb01e51f3.dpitex"]
+
+[params]
+
+base_scale=4.0
+saturation=1.0
+color_map={}
+compress=true

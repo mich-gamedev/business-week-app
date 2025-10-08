@@ -13,12 +13,14 @@ config_version=5
 config/name="business_week_app"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.5")
+run/low_processor_mode=true
 config/icon="res://icon.svg"
 
 [display]
 
-window/size/viewport_width=720
-window/size/viewport_height=1600
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=1
 
 [editor_plugins]
 
@@ -33,4 +35,5 @@ theme/custom="uid://c3p3vttb1aau0"
 
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-environment/defaults/default_clear_color=Color(0.1254902, 0.12941177, 0.14509805, 1)
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.09411765, 0.09411765, 0.14509805, 1)
