@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=3 uid="uid://t2atws1w8w3v"]
+
+[ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="1_gp83q"]
+[ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="2_ka7dd"]
+[ext_resource type="Script" uid="uid://cnwg0q66fj8dp" path="res://components/fade_in.gd" id="3_n7ejq"]
+
+[sub_resource type="Resource" id="Resource_kwkdi"]
+script = ExtResource("2_ka7dd")
+
+[sub_resource type="Resource" id="Resource_sphfy"]
+script = ExtResource("2_ka7dd")
+
+[node name="ScrollContainer" type="ScrollContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gp83q")
+wheel_scroll_damper = SubResource("Resource_kwkdi")
+dragging_scroll_damper = SubResource("Resource_sphfy")
+metadata/_custom_type_script = "uid://bgqglerkcylxx"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+text = "courtesy of:"
+autowrap_mode = 3
+script = ExtResource("3_n7ejq")
+
+[node name="Label3" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+text = "· ACES, the hosts of business week"
+autowrap_mode = 3
+script = ExtResource("3_n7ejq")
+
+[node name="Label4" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+text = "· The Greenville Elks Lodge #145"
+autowrap_mode = 3
+script = ExtResource("3_n7ejq")
+
+[node name="Label5" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+text = "· The brilliant students in team A2"
+autowrap_mode = 3
+script = ExtResource("3_n7ejq")
+
+[node name="Label6" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+text = "· The judges, for considering our work and dedicating their time for us."
+autowrap_mode = 3
+script = ExtResource("3_n7ejq")

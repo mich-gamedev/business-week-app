@@ -1,0 +1,1297 @@
+[gd_scene load_steps=26 format=3 uid="uid://dwi61wyecbywa"]
+
+[ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="1_h3o5y"]
+[ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="2_07q3p"]
+[ext_resource type="Texture2D" uid="uid://bby0nryuevl6c" path="res://icons/ecg_heart_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="3_1tv1e"]
+[ext_resource type="Script" uid="uid://cnwg0q66fj8dp" path="res://components/fade_in.gd" id="3_6gbeq"]
+[ext_resource type="Texture2D" uid="uid://cyc0syre6i87e" path="res://icons/device_thermostat_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="4_6gbeq"]
+[ext_resource type="Texture2D" uid="uid://balqcep2bms8v" path="res://icons/steps_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="5_bithb"]
+[ext_resource type="Texture2D" uid="uid://vsl75skagkbv" path="res://icons/bedtime_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="6_7ipiy"]
+[ext_resource type="Texture2D" uid="uid://dlx3wotme3irj" path="res://icons/globe_location_pin_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="8_b7f2j"]
+[ext_resource type="Texture2D" uid="uid://bswe15kov1qqp" path="res://icons/earbud_left_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="9_e87en"]
+[ext_resource type="Texture2D" uid="uid://c0c5umdsk7day" path="res://icons/earbud_right_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="10_f25lt"]
+[ext_resource type="Texture2D" uid="uid://lsvj6ke184f5" path="res://icons/mode_heat_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="11_6iyv8"]
+[ext_resource type="Texture2D" uid="uid://exx1lc7p0bmr" path="res://icons/respiratory_rate_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="12_e87en"]
+
+[sub_resource type="Resource" id="Resource_uf2s6"]
+script = ExtResource("2_07q3p")
+
+[sub_resource type="Resource" id="Resource_im0gt"]
+script = ExtResource("2_07q3p")
+
+[sub_resource type="Gradient" id="Gradient_ji3qe"]
+colors = PackedColorArray(0, 0, 0, 0, 0.9529412, 0.54509807, 0.65882355, 0.36078432)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_5mc15"]
+gradient = SubResource("Gradient_ji3qe")
+
+[sub_resource type="Gradient" id="Gradient_b7f2j"]
+offsets = PackedFloat32Array(0, 0.83116883, 1)
+colors = PackedColorArray(0.9529412, 0.54509807, 0.65882355, 0.5019608, 0.9529412, 0.54509807, 0.65882355, 1, 0.8039216, 0.8392157, 0.95686275, 1)
+
+[sub_resource type="Gradient" id="Gradient_e87en"]
+offsets = PackedFloat32Array(0, 0.83116883, 1)
+colors = PackedColorArray(0.92156863, 0.627451, 0.6745098, 0.5019608, 0.92156863, 0.627451, 0.6745098, 1, 0.8039216, 0.8392157, 0.95686275, 1)
+
+[sub_resource type="Gradient" id="Gradient_f25lt"]
+offsets = PackedFloat32Array(0, 0.83116883, 1)
+colors = PackedColorArray(0.98039216, 0.7019608, 0.5294118, 0.5019608, 0.98039216, 0.7019608, 0.5294118, 1, 0.8039216, 0.8392157, 0.95686275, 1)
+
+[sub_resource type="Gradient" id="Gradient_07id5"]
+offsets = PackedFloat32Array(0, 0.83116883, 1)
+colors = PackedColorArray(0.9764706, 0.8862745, 0.6862745, 0.5019608, 0.9764706, 0.8862745, 0.6862745, 1, 0.8039216, 0.8392157, 0.95686275, 1)
+
+[sub_resource type="Gradient" id="Gradient_iqv58"]
+colors = PackedColorArray(0, 0, 0, 0, 0.9764706, 0.8862745, 0.6862745, 0.36078432)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_8yixi"]
+gradient = SubResource("Gradient_iqv58")
+
+[sub_resource type="Gradient" id="Gradient_6iyv8"]
+offsets = PackedFloat32Array(0, 0.83116883, 1)
+colors = PackedColorArray(0.6509804, 0.8901961, 0.6313726, 0.5019608, 0.6509804, 0.8901961, 0.6313726, 1, 0.8039216, 0.8392157, 0.95686275, 1)
+
+[sub_resource type="Gradient" id="Gradient_j82mu"]
+colors = PackedColorArray(0, 0, 0, 0, 0.6509804, 0.8901961, 0.6313726, 0.36078432)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_07id5"]
+gradient = SubResource("Gradient_j82mu")
+
+[node name="Details" type="ScrollContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h3o5y")
+wheel_scroll_damper = SubResource("Resource_uf2s6")
+dragging_scroll_damper = SubResource("Resource_im0gt")
+metadata/_custom_type_script = "uid://bgqglerkcylxx"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="Heartrate" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Heartrate"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Heartrate/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("3_1tv1e")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Cardio"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Heartrate"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer/Heartrate"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Control" type="Control" parent="VBoxContainer/Heartrate/HBoxContainer5"]
+custom_minimum_size = Vector2(232, 96)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Heartrate/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator7" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator8" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator9" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator10" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator11" type="VSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Heartrate/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="HSeparator" parent="VBoxContainer/Heartrate/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Heartrate/HBoxContainer5/Control"]
+custom_minimum_size = Vector2(12, 0)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = -1.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_5mc15")
+expand_mode = 1
+
+[node name="Line2D" type="Line2D" parent="VBoxContainer/Heartrate/HBoxContainer5/Control"]
+points = PackedVector2Array(0, 72, 21, 80, 42, 60, 63, 50, 84, 70, 105, 80, 126, 85, 147, 80, 168, 60, 189, 30, 210, 70, 231, 40)
+width = 2.0
+default_color = Color(0.92941177, 0.5294118, 0.5882353, 1)
+gradient = SubResource("Gradient_b7f2j")
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/Heartrate/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/Heartrate/HBoxContainer5/HBoxContainer2"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(0.9529412, 0.54509807, 0.65882355, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer5/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Heart rate (BPM)"
+autowrap_mode = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/Heartrate"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer3"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Heart Rate"
+
+[node name="Label" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "102 BPM"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/Heartrate"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer4"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Blood Presure"
+
+[node name="Label" type="Label" parent="VBoxContainer/Heartrate/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "115/79 mm Hg"
+
+[node name="BodyTemp" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/BodyTemp"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/BodyTemp/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("4_6gbeq")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/BodyTemp/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Body temperature"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/BodyTemp"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/BodyTemp"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Control" type="Control" parent="VBoxContainer/BodyTemp/HBoxContainer4"]
+custom_minimum_size = Vector2(232, 96)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator7" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator8" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator9" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator10" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator11" type="VSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="HSeparator" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control"]
+custom_minimum_size = Vector2(12, 0)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = -1.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_5mc15")
+expand_mode = 1
+
+[node name="Line2D2" type="Line2D" parent="VBoxContainer/BodyTemp/HBoxContainer4/Control"]
+points = PackedVector2Array(0, 72, 22, 66, 42, 63, 64, 64, 84, 70, 107, 68, 127, 62, 148, 61, 168, 60, 190, 53, 211, 50, 231, 57)
+width = 2.0
+default_color = Color(0.92156863, 0.627451, 0.6745098, 1)
+gradient = SubResource("Gradient_e87en")
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/BodyTemp/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/BodyTemp/HBoxContainer4/HBoxContainer2"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(0.92156863, 0.627451, 0.6745098, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/BodyTemp/HBoxContainer4/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Tempurate (F°)"
+autowrap_mode = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/BodyTemp"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/BodyTemp/HBoxContainer3"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Tempurate"
+
+[node name="Label" type="Label" parent="VBoxContainer/BodyTemp/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "98.6° F"
+
+[node name="Steps" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Steps"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Steps/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("5_bithb")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Steps/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Steps"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Steps"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/Steps"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Control" type="Control" parent="VBoxContainer/Steps/HBoxContainer4"]
+custom_minimum_size = Vector2(232, 96)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Steps/HBoxContainer4/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator7" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator8" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator9" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator10" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator11" type="VSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Steps/HBoxContainer4/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="HSeparator" parent="VBoxContainer/Steps/HBoxContainer4/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Steps/HBoxContainer4/Control"]
+custom_minimum_size = Vector2(12, 0)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = -1.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_5mc15")
+expand_mode = 1
+
+[node name="Line2D" type="Line2D" parent="VBoxContainer/Steps/HBoxContainer4/Control"]
+points = PackedVector2Array(0, 96, 22, 78, 42, 63, 64, 63, 84, 63, 107, 63, 127, 53, 148, 52, 168, 45, 190, 30, 211, 30, 231, 30)
+width = 2.0
+default_color = Color(0.92156863, 0.627451, 0.6745098, 1)
+gradient = SubResource("Gradient_f25lt")
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/Steps/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/Steps/HBoxContainer4/HBoxContainer2"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(0.98039216, 0.7019608, 0.5294118, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/Steps/HBoxContainer4/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Footsteps (since this morning)"
+autowrap_mode = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/Steps"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Steps/HBoxContainer3"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Footsteps"
+
+[node name="Label" type="Label" parent="VBoxContainer/Steps/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "9,782"
+
+[node name="SleepTimes" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/SleepTimes"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/SleepTimes/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("6_7ipiy")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Sleep cycles"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/SleepTimes"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/SleepTimes"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/SleepTimes/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "· Monday"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "8.1 hrs"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer/SleepTimes/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "· Tuesday"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "7.9 hrs"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer/SleepTimes/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "· Wednesday"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "7.4 hrs"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/SleepTimes/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "· Thursday"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "8.0 hrs"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/SleepTimes/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "· Friday"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/SleepTimes/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "8.3 hrs"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="Location" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Location"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Location/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("8_b7f2j")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Location/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Location"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Location"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Location"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/Location/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer2"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("9_e87en")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Left earbud"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+text = "9 Donation Rd, Greenville, PA 16125"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer/Location/VBoxContainer"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer6"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("10_f25lt")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Right earbud"
+text_overrun_behavior = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/Location/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+text = "9 Donation Rd, Greenville, PA 16125"
+horizontal_alignment = 2
+text_overrun_behavior = 1
+
+[node name="Calories" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Calories"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Calories/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("11_6iyv8")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Calories/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Calories"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Calories"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer/Calories"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Control" type="Control" parent="VBoxContainer/Calories/HBoxContainer5"]
+custom_minimum_size = Vector2(232, 96)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Calories/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator7" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator8" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator9" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator10" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator11" type="VSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Calories/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="HSeparator" parent="VBoxContainer/Calories/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="Line2D" type="Line2D" parent="VBoxContainer/Calories/HBoxContainer5/Control"]
+points = PackedVector2Array(0, 72, 21, 80, 42, 60, 63, 50, 84, 70, 105, 80, 126, 85, 147, 80, 168, 60, 189, 30, 210, 70, 231, 40)
+width = 2.0
+default_color = Color(0.92941177, 0.5294118, 0.5882353, 1)
+gradient = SubResource("Gradient_07id5")
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Calories/HBoxContainer5/Control/Line2D"]
+custom_minimum_size = Vector2(12, 96)
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 219.0
+offset_right = 231.0
+offset_bottom = 96.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_8yixi")
+expand_mode = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/Calories/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/Calories/HBoxContainer5/HBoxContainer2"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(0.9764706, 0.8862745, 0.6862745, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/Calories/HBoxContainer5/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Calories burned"
+autowrap_mode = 3
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/Calories"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Calories/HBoxContainer4"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Calories gained"
+
+[node name="Label" type="Label" parent="VBoxContainer/Calories/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "+2315 cal"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/Calories"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Calories/HBoxContainer3"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Calories burned"
+
+[node name="Label" type="Label" parent="VBoxContainer/Calories/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "-2307 cal"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer/Calories"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Calories/HBoxContainer6"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Caloric difference"
+
+[node name="Label" type="Label" parent="VBoxContainer/Calories/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "+8 cal"
+
+[node name="Respiratory" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Respiratory"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Respiratory/HBoxContainer"]
+modulate = Color(0.7294118, 0.7607843, 0.87058824, 1)
+layout_mode = 2
+texture = ExtResource("12_e87en")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Respiratory/HBoxContainer"]
+layout_mode = 2
+mouse_filter = 1
+theme_type_variation = &"HeaderMedium"
+text = "Respiratory"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Respiratory"]
+layout_mode = 2
+mouse_filter = 1
+script = ExtResource("3_6gbeq")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer/Respiratory"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Control" type="Control" parent="VBoxContainer/Respiratory/HBoxContainer5"]
+custom_minimum_size = Vector2(232, 96)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Respiratory/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator7" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator8" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator9" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator10" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="HSeparator11" type="VSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 2
+mouse_filter = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Respiratory/HBoxContainer5/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator3" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator4" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator5" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="HSeparator6" type="HSeparator" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 2
+mouse_filter = 1
+
+[node name="Line2D" type="Line2D" parent="VBoxContainer/Respiratory/HBoxContainer5/Control"]
+points = PackedVector2Array(0, 72, 21, 80, 42, 60, 63, 50, 84, 70, 105, 80, 126, 85, 147, 80, 168, 60, 189, 30, 210, 70, 231, 40)
+width = 2.0
+default_color = Color(0.92941177, 0.5294118, 0.5882353, 1)
+gradient = SubResource("Gradient_6iyv8")
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Respiratory/HBoxContainer5/Control/Line2D"]
+custom_minimum_size = Vector2(12, 0)
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 219.0
+offset_right = 231.0
+offset_bottom = 96.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_07id5")
+expand_mode = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/Respiratory/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/Respiratory/HBoxContainer5/HBoxContainer2"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+mouse_filter = 1
+color = Color(0.6509804, 0.8901961, 0.6313726, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/Respiratory/HBoxContainer5/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+text = "Breaths per minute"
+autowrap_mode = 3
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/Respiratory"]
+layout_mode = 2
+script = ExtResource("3_6gbeq")
+
+[node name="Label2" type="Label" parent="VBoxContainer/Respiratory/HBoxContainer4"]
+layout_mode = 2
+mouse_filter = 1
+text = "· Breaths per minute"
+
+[node name="Label" type="Label" parent="VBoxContainer/Respiratory/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 10
+mouse_filter = 1
+text = "17 BPM"
