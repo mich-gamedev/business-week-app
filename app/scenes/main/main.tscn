@@ -1,10 +1,11 @@
-[gd_scene load_steps=21 format=3 uid="uid://ckdprvw8syii3"]
+[gd_scene load_steps=22 format=3 uid="uid://ckdprvw8syii3"]
 
 [ext_resource type="Texture2D" uid="uid://djvvbo0mjlaxa" path="res://icons/home_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://bbxe1tclakp6v" path="res://scenes/main/main.gd" id="1_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://ciu2h4gsatn4q" path="res://icons/emoticon_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="2_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://dwi61wyecbywa" path="res://scenes/details/details.tscn" id="3_a8run"]
 [ext_resource type="Texture2D" uid="uid://b2xp54vr7e54d" path="res://icons/account_circle_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://clymbbuhy0kib" path="res://scenes/account/account.tscn" id="4_blune"]
 [ext_resource type="PackedScene" uid="uid://t2atws1w8w3v" path="res://scenes/other/credits.tscn" id="4_ouso4"]
 [ext_resource type="Texture2D" uid="uid://ctc8i1tr4ah1v" path="res://icons/menu_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="4_tefeu"]
 [ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="6_tipki"]
@@ -369,6 +370,10 @@ size_flags_vertical = 3
 visible = false
 layout_mode = 2
 
+[node name="Account" parent="Portrait/VSplitContainer/MarginContainer/PanelContainer/VBoxContainer/LandscapeMenus" instance=ExtResource("4_blune")]
+visible = false
+layout_mode = 2
+
 [node name="Extra" parent="Portrait/VSplitContainer/MarginContainer/PanelContainer/VBoxContainer/LandscapeMenus" instance=ExtResource("4_ouso4")]
 visible = false
 layout_mode = 2
@@ -600,6 +605,10 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Details" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer/PortraitMenus" instance=ExtResource("3_a8run")]
+visible = false
+layout_mode = 2
+
+[node name="Account" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer/PortraitMenus" instance=ExtResource("4_blune")]
 visible = false
 layout_mode = 2
 
