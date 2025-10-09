@@ -1,22 +1,24 @@
-[gd_scene load_steps=18 format=3 uid="uid://ckdprvw8syii3"]
+[gd_scene load_steps=19 format=3 uid="uid://ckdprvw8syii3"]
 
 [ext_resource type="Texture2D" uid="uid://djvvbo0mjlaxa" path="res://icons/home_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="1_o5qli"]
-[ext_resource type="Script" uid="uid://bbxe1tclakp6v" path="res://scenes/main.gd" id="1_o6xl0"]
+[ext_resource type="Script" uid="uid://bbxe1tclakp6v" path="res://scenes/main/main.gd" id="1_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://ciu2h4gsatn4q" path="res://icons/emoticon_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="2_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://b2xp54vr7e54d" path="res://icons/account_circle_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="3_tbgi4"]
 [ext_resource type="Texture2D" uid="uid://ctc8i1tr4ah1v" path="res://icons/menu_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="4_tefeu"]
 [ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="6_tipki"]
 [ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="7_85g3d"]
 [ext_resource type="Texture2D" uid="uid://pi3l6or43pt6" path="res://icons/bluetooth_connected_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" id="8_85g3d"]
-[ext_resource type="PackedScene" uid="uid://dgc534f81lvpy" path="res://scenes/home_items.tscn" id="8_tipki"]
+[ext_resource type="PackedScene" uid="uid://dgc534f81lvpy" path="res://scenes/home/home_items.tscn" id="8_tipki"]
 
-[sub_resource type="ButtonGroup" id="ButtonGroup_o5qli"]
+[sub_resource type="ButtonGroup" id="ButtonGroup_b1x3f"]
 
 [sub_resource type="Resource" id="Resource_choun"]
 script = ExtResource("7_85g3d")
 
 [sub_resource type="Resource" id="Resource_ya4ey"]
 script = ExtResource("7_85g3d")
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_o5qli"]
 
 [sub_resource type="Gradient" id="Gradient_0wfyh"]
 offsets = PackedFloat32Array(0, 0.39816934, 0.61098397, 0.7139588, 1)
@@ -106,26 +108,50 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("../../Portrait/VSplitContainer:scale")
+tracks/6/path = NodePath("../../Portrait:modulate")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(1, 1)]
+"values": [Color(1, 1, 1, 1)]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
 tracks/7/enabled = true
-tracks/7/path = NodePath("../../Portrait/VSplitContainer:modulate")
+tracks/7/path = NodePath("../../Portrait:scale")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("../../Landscape:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
 "values": [Color(1, 1, 1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("../../Landscape:scale")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_sgp6g"]
@@ -207,26 +233,64 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("../../Portrait/VSplitContainer:scale")
+tracks/6/path = NodePath("../../Portrait:modulate")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(3.4499998, 5.2),
-"transitions": PackedFloat32Array(-22.627409, 1),
+"times": PackedFloat32Array(3.45, 5.2),
+"transitions": PackedFloat32Array(-6.7271657, 1),
 "update": 0,
-"values": [Vector2(0.5, 0.5), Vector2(1, 1)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
 tracks/7/enabled = true
-tracks/7/path = NodePath("../../Portrait/VSplitContainer:modulate")
+tracks/7/path = NodePath("../../Portrait:scale")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(3.4499998, 5.2),
+"times": PackedFloat32Array(3.45, 5.2),
+"transitions": PackedFloat32Array(-22.627409, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("../../Landscape:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(3.45, 5.2),
 "transitions": PackedFloat32Array(-6.7271657, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("../../Landscape:scale")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(3.45, 5.2),
+"transitions": PackedFloat32Array(-22.627409, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/10/type = "method"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("../..")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"start_items"
+}]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_0wfyh"]
@@ -254,6 +318,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VSplitContainer" type="VBoxContainer" parent="Portrait"]
+modulate = Color(1, 1, 1, 0.9998164)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -285,6 +350,19 @@ horizontal_alignment = 1
 [node name="HSeparator" type="HSeparator" parent="Portrait/VSplitContainer/MarginContainer/PanelContainer/VBoxContainer"]
 layout_mode = 2
 
+[node name="LandscapeMenus" type="MarginContainer" parent="Portrait/VSplitContainer/MarginContainer/PanelContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Home" parent="Portrait/VSplitContainer/MarginContainer/PanelContainer/VBoxContainer/LandscapeMenus" instance=ExtResource("8_tipki")]
+layout_mode = 2
+size_flags_vertical = 3
+
 [node name="MarginContainer2" type="MarginContainer" parent="Portrait/VSplitContainer"]
 layout_mode = 2
 theme_override_constants/margin_left = 8
@@ -292,51 +370,52 @@ theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 32
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Portrait/VSplitContainer/MarginContainer2"]
+[node name="PortraitButtons" type="HBoxContainer" parent="Portrait/VSplitContainer/MarginContainer2"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 32)
 layout_mode = 2
 alignment = 1
 
-[node name="Home" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/HBoxContainer"]
+[node name="Home" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/PortraitButtons"]
 custom_minimum_size = Vector2(44, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"FlatButton"
 toggle_mode = true
-button_group = SubResource("ButtonGroup_o5qli")
+button_group = SubResource("ButtonGroup_b1x3f")
 icon = ExtResource("1_o5qli")
 icon_alignment = 1
 expand_icon = true
 
-[node name="Details" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/HBoxContainer"]
+[node name="Details" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/PortraitButtons"]
 custom_minimum_size = Vector2(44, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"FlatButton"
 toggle_mode = true
-button_group = SubResource("ButtonGroup_o5qli")
+button_group = SubResource("ButtonGroup_b1x3f")
 icon = ExtResource("2_jyhfs")
 icon_alignment = 1
 expand_icon = true
 
-[node name="Account" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/HBoxContainer"]
+[node name="Account" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/PortraitButtons"]
 custom_minimum_size = Vector2(44, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"FlatButton"
 toggle_mode = true
-button_group = SubResource("ButtonGroup_o5qli")
+button_group = SubResource("ButtonGroup_b1x3f")
 icon = ExtResource("3_tbgi4")
 icon_alignment = 1
 expand_icon = true
 
-[node name="Extra" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/HBoxContainer"]
+[node name="Extra" type="Button" parent="Portrait/VSplitContainer/MarginContainer2/PortraitButtons"]
 custom_minimum_size = Vector2(44, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"FlatButton"
 toggle_mode = true
-button_group = SubResource("ButtonGroup_o5qli")
+button_group = SubResource("ButtonGroup_b1x3f")
 icon = ExtResource("4_tefeu")
 icon_alignment = 1
 expand_icon = true
@@ -388,11 +467,12 @@ wheel_scroll_damper = SubResource("Resource_choun")
 dragging_scroll_damper = SubResource("Resource_ya4ey")
 metadata/_custom_type_script = "uid://bgqglerkcylxx"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer"]
+[node name="LandscapeButtons" type="VBoxContainer" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Home" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/VBoxContainer"]
+[node name="Home" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/LandscapeButtons"]
 custom_minimum_size = Vector2(44, 32)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -406,7 +486,7 @@ icon = ExtResource("1_o5qli")
 alignment = 0
 expand_icon = true
 
-[node name="Details" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/VBoxContainer"]
+[node name="Details" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/LandscapeButtons"]
 custom_minimum_size = Vector2(44, 32)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -419,7 +499,7 @@ icon = ExtResource("2_jyhfs")
 alignment = 0
 expand_icon = true
 
-[node name="Account" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/VBoxContainer"]
+[node name="Account" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/LandscapeButtons"]
 custom_minimum_size = Vector2(44, 32)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -432,7 +512,7 @@ icon = ExtResource("3_tbgi4")
 alignment = 0
 expand_icon = true
 
-[node name="Settings" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/VBoxContainer"]
+[node name="Settings" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/SmoothScrollContainer/LandscapeButtons"]
 custom_minimum_size = Vector2(44, 32)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -464,7 +544,7 @@ expand_icon = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Button2" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button3" type="Button" parent="Landscape/HSplitContainer/MarginContainer2/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(24, 0)
 layout_mode = 2
 size_flags_horizontal = 8
@@ -495,7 +575,8 @@ horizontal_alignment = 1
 [node name="HSeparator" type="HSeparator" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer"]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer"]
+[node name="PortraitMenus" type="MarginContainer" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer"]
+unique_name_in_owner = true
 clip_contents = true
 layout_mode = 2
 size_flags_vertical = 3
@@ -504,7 +585,7 @@ theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 8
 
-[node name="Control" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer/MarginContainer" instance=ExtResource("8_tipki")]
+[node name="Home" parent="Landscape/HSplitContainer/MarginContainer/PanelContainer/VBoxContainer/PortraitMenus" instance=ExtResource("8_tipki")]
 layout_mode = 2
 size_flags_vertical = 3
 

@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=15 format=3 uid="uid://c3p3vttb1aau0"]
+[gd_resource type="Theme" load_steps=19 format=3 uid="uid://c3p3vttb1aau0"]
 
 [ext_resource type="FontFile" uid="uid://c7de2nche85if" path="res://fonts/TenorSans-Regular.ttf" id="1_vmmo2"]
 [ext_resource type="FontFile" uid="uid://dxp1wmj7nnp6i" path="res://fonts/OpenSans-Regular.ttf" id="2_0ru1r"]
@@ -103,6 +103,59 @@ corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
 anti_aliasing = false
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxqhr"]
+bg_color = Color(0.42352942, 0.4392157, 0.5254902, 0.36862746)
+border_width_left = 2
+border_width_top = 4
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42352942, 0.4392157, 0.5254902, 1)
+border_blend = true
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcxlh"]
+bg_color = Color(0.6509804, 0.8901961, 0.6313726, 0.36862746)
+border_width_left = 2
+border_width_top = 4
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.6509804, 0.8901961, 0.6313726, 1)
+border_blend = true
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_csr5i"]
+bg_color = Color(0.6509804, 0.8901961, 0.6313726, 0.36862746)
+border_width_left = 2
+border_width_top = 4
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.6509804, 0.8901961, 0.6313726, 1)
+border_blend = true
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_80nxt"]
+content_margin_left = 4.0
+bg_color = Color(0.06666667, 0.06666667, 0.105882354, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.19215687, 0.19607843, 0.26666668, 1)
+border_blend = true
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_0ru1r"]
 color = Color(0.27058825, 0.2784314, 0.3529412, 1)
 vertical = true
@@ -133,4 +186,8 @@ InfoPanel/base_type = &"PanelContainer"
 InfoPanel/styles/panel = SubResource("StyleBoxFlat_t1uk1")
 Label/colors/font_color = Color(0.7294118, 0.7607843, 0.87058824, 1)
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_ci82a")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_uxqhr")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_tcxlh")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_csr5i")
+VScrollBar/styles/scroll = SubResource("StyleBoxFlat_80nxt")
 VSeparator/styles/separator = SubResource("StyleBoxLine_0ru1r")
