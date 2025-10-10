@@ -72,12 +72,14 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "email:"
 script = ExtResource("4_0tf4y")
 
 [node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer2"]
 layout_mode = 2
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "N/A (Guest account)"
 script = ExtResource("4_0tf4y")
 
@@ -98,12 +100,14 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "phone #:"
 script = ExtResource("4_0tf4y")
 
 [node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer4"]
 layout_mode = 2
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "N/A (Guest account)"
 script = ExtResource("4_0tf4y")
 
@@ -124,12 +128,14 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "password:"
 script = ExtResource("4_0tf4y")
 
 [node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer3"]
 layout_mode = 2
 mouse_filter = 1
+theme_override_font_sizes/font_size = 20
 text = "N/A (Guest account)"
 script = ExtResource("4_0tf4y")
 
