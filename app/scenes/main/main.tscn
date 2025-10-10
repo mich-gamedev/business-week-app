@@ -386,7 +386,7 @@ theme_override_constants/margin_bottom = 32
 
 [node name="PortraitButtons" type="HBoxContainer" parent="Portrait/VSplitContainer/MarginContainer2"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 32)
 layout_mode = 2
 alignment = 1
 
